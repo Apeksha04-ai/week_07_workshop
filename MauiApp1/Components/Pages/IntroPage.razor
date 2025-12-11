@@ -1,0 +1,216 @@
+@page "/intro"
+@page "/"
+
+<PageTitle>Ithari International College</PageTitle>
+
+<div class="intro-container">
+    <div class="intro-content">
+        <h1 class="college-heading">Welcome to Ithari International College</h1>
+        
+        <div class="college-image-container">
+            <img src="images/college.png" 
+                 alt="Ithari International College" 
+                 class="college-image" />
+        </div>
+        
+        <div class="college-description">
+            <p>
+                Ithari International College, located in the heart of Sunsari district, 
+                is a premier educational institution committed to excellence in higher education. 
+                Established with a vision to nurture future leaders and innovators, we provide 
+                world-class education combined with practical skill development.
+            </p>
+            
+            <p>
+                Our college offers a diverse range of programs in Science, Management, Humanities, 
+                and Technology, designed to prepare students for the challenges of the modern world. 
+                With state-of-the-art facilities, experienced faculty, and a student-centered approach, 
+                we strive to create an environment where academic excellence meets holistic development.
+            </p>
+            
+            <p>
+                At Ithari International College, we believe in empowering students with knowledge, 
+                skills, and values that will help them succeed not just academically, but in all 
+                aspects of life. Join us in our journey towards educational excellence and 
+                personal growth.
+            </p>
+        </div>
+        
+        <div class="college-stats">
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Students</p>
+            </div>
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Expert Faculty</p>
+            </div>
+            <div class="stat-item">
+                <h3>10+</h3>
+                <p>Programs Offered</p>
+            </div>
+            <div class="stat-item">
+                <h3>95%</h3>
+                <p>Success Rate</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .intro-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .intro-content {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        color: white;
+    }
+
+    .college-heading {
+        text-align: center;
+        font-size: 2.5em;
+        font-weight: bold;
+        margin-bottom: 30px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        animation: fadeInDown 1s ease-in-out;
+    }
+
+    .college-image-container {
+        text-align: center;
+        margin: 30px 0;
+        animation: zoomIn 1s ease-in-out;
+    }
+
+    .college-image {
+        max-width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        border: 5px solid rgba(255, 255, 255, 0.3);
+        max-height: 500px;
+        object-fit: cover;
+    }
+
+    .college-description {
+        margin: 30px 0;
+        line-height: 1.8;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .college-description p {
+        margin-bottom: 20px;
+        font-size: 1.1em;
+        text-align: justify;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        border-radius: 10px;
+        backdrop-filter: blur(10px);
+    }
+
+    .college-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        margin-top: 40px;
+        animation: fadeInUp 2s ease-in-out;
+    }
+
+    .stat-item {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 25px;
+        border-radius: 15px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .stat-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .stat-item h3 {
+        font-size: 2.5em;
+        margin: 0;
+        font-weight: bold;
+        color: #ffd700;
+    }
+
+    .stat-item p {
+        margin: 10px 0 0 0;
+        font-size: 1em;
+        opacity: 0.9;
+    }
+
+    @@keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @@keyframes zoomIn {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .intro-content {
+            padding: 20px;
+        }
+
+        .college-heading {
+            font-size: 1.8em;
+        }
+
+        .college-description p {
+            font-size: 1em;
+        }
+
+        .college-stats {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .stat-item h3 {
+            font-size: 2em;
+        }
+    }
+</style>

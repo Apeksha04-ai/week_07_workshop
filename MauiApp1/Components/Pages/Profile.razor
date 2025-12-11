@@ -1,0 +1,121 @@
+@page "/profile"
+
+<PageTitle>Student Profile</PageTitle>
+
+<div class="profile-container">
+    <div class="profile-card">
+        <h1 class="page-title">Student Profile</h1>
+        
+        <div class="profile-photo">
+            <img src="@photoPath" alt="Student Photo" />
+        </div>
+        
+        <div class="profile-info">
+            <div class="info-item">
+                <label>Student Name:</label>
+                <p>@studentName</p>
+            </div>
+            
+            <div class="info-item">
+                <label>Course Name:</label>
+                <p>@courseName</p>
+            </div>
+            
+            <div class="info-item">
+                <label>Batch Year:</label>
+                <p>@batchYear</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    // Variables to store student information
+    private string photoPath = "images/student1.jpg";
+    private string studentName = "Apeksha Neupane";
+    private string courseName = ".NET MAUI Hybrid Training";
+    private string batchYear = "2025";
+}
+
+<style>
+    .profile-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        padding: 20px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .profile-card {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        max-width: 500px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .page-title {
+        color: #667eea;
+        font-size: 2em;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    .profile-photo {
+        margin: 20px 0;
+    }
+
+    .profile-photo img {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid #667eea;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .profile-info {
+        margin-top: 30px;
+        text-align: left;
+    }
+
+    .info-item {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        border-left: 4px solid #667eea;
+    }
+
+    .info-item label {
+        display: block;
+        font-weight: bold;
+        color: #667eea;
+        margin-bottom: 5px;
+        font-size: 0.9em;
+    }
+
+    .info-item p {
+        margin: 0;
+        font-size: 1.1em;
+        color: #333;
+    }
+
+    @@media (max-width: 600px) {
+        .profile-card {
+            padding: 20px;
+        }
+
+        .profile-photo img {
+            width: 150px;
+            height: 150px;
+        }
+
+        .page-title {
+            font-size: 1.5em;
+        }
+    }
+</style>
